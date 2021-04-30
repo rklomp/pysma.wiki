@@ -1,0 +1,1 @@
+List all devices and their supported params
